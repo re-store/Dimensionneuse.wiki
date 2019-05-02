@@ -1,12 +1,12 @@
 # DIMENSIONNEUSE V1.0.0 _by WAO_ 
-Project under Creative Commons Licence CC-BY
-
-Short description about what it is : 
 
 The Dimensionneuse is a device that aims at acquiring an object's dimensions in order to categorize random materials. It is being developped by WAO and WOMA. 
 
+Project under Creative Commons Licence CC-BY
+
 ## THE BIG PICTURE
 ### Why to use the Dimensionneuse ?
+
 ### How it works
 
 ## HOW TO SETUP 
