@@ -64,6 +64,8 @@ You will also need to buy a [breadboard](https://www.adafruit.com/product/64), a
 
 You'll need to build your own analysis surface. You may create one from scratch, but using an existing surface (for instance like a table) will also do the trick. However, should you want to create a custom analysis surface, here is a litlle blueprint to help you :  
 ![Exemple of analysis surface for the Dimensionneuse](https://image.noelshack.com/fichiers/2019/19/2/1557223151-dimensionneuse-02-02.png)
+
+
 ![V1.0.0 of the Dimensionneuse](https://image.noelshack.com/fichiers/2019/19/2/1557232505-v-ogrwevp922bukj4przjwdh1oip-1-hwj7kmpzi1kwbwcoo-mrergmzldx5cycue6ly0upczjteu91yh964ntcoqoh82rnbtnhyojv2sfl9trczhrlsvs-nygfwvc7uqrrchib80mqbeabozidgm-6h2i7sjl1e5bdfatmmowda3k9wngfzz8raff5jq32h8vsh7hdknijba7ddyhkj.jpg)
 
 ### 3. Node.js and Node Package Manager (NPM)
