@@ -14,15 +14,32 @@ The idea behind the Dimensionneuse is to create a device that would allow us to 
 
 ### How it works
 
-The Dimensionneuse is 
-![Referencing objects](https://image.noelshack.com/fichiers/2019/19/2/1557223148-diagramme-re-store-seoul-2019-higher-quality-plan-de-travail-1.png)
+The Dimensionneuse is part of a complex process :
+![Referencing objects](https://image.noelshack.com/fichiers/2019/19/2/1557225878-diagramme-re-store-seoul-2019-plan-de-travail-1.png)
+
+### Step 1:
+
+### Step 2:
+
+### Step 3:
+
+### Step 4:
+
+### Step 5:
+
 ## HOW TO SETUP
 ### What you need to buy and to install
 
 1. What you'll need
+
 2. What to build for yourself
+You'll need to build your own analysis surface; in order to help you, here's a little blueprint : 
+![Exemple of analysis surface for the Dimensionneuse](https://image.noelshack.com/fichiers/2019/19/2/1557223151-dimensionneuse-02-02.png)
+
 3. Node.js and Node Package Manager (NPM)
+
 4. PostgreSQL
+
 5. MySQL
 
 ### How to set-up everything
