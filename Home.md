@@ -47,7 +47,7 @@ Finally, based on the created database, there will be plugins and a market place
 
 ![Step 5](https://image.noelshack.com/fichiers/2019/19/2/1557231489-czcz.png)
 
-## HOW TO SETUP
+## WHAT TO INSTALL
 
 ### What you need to buy and to install
 
@@ -79,7 +79,7 @@ or [MySQL](https://www.npmjs.com/package/mysql). As far as the databases are con
 
 Here are a couple of links to install [MySQL](https://websiteforstudents.com/getting-apache2-mysql-php-windows-10/), [PostgreSQL](https://www.guru99.com/download-install-postgresql.html) on Windows. However, it's better to use a Raspberry Pi as server; to that end, you should install your database on it **PUT LINKS TO INSTALL POSTGRESQL OR MYSQL ON RASPBERRY PI 3B+**
 
-### How to set-up everything
+## HOW TO SETUP
 
 ### 1. Pluging your sensors
 
