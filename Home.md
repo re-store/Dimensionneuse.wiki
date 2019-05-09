@@ -71,27 +71,22 @@ You'll need to build your own analysis surface. You may create one from scratch,
 ### 3. Node.js and Node Package Manager (NPM)
 
 You will need to install Node, NPM, and a couple Node packages to use the Dimensionneuse. If you are on Raspberry, you will need to do a sudo apt-get install or download the ARM version you need. All links are available [here](https://nodejs.org/en/download/).   
-Using the console (whether you are on Raspberry Pi or Windows/ Mac), you may verify if Node.js and NPM are correctly installed doing a node -v and npm -v. it sould prompt Node and NPM versions; if not, you've not correctly install Node.
+
+Then, using the console (whether you are on Raspberry Pi or Windows/ Mac), you may verify if Node.js and NPM are correctly installed doing a node -v and npm -v. it sould prompt Node and NPM versions; if not, you've not correctly install Node.
 
 After having installed Node and NPM, you must install these packages : [Readline-sync](https://www.npmjs.com/package/readline-sync), [Johnny-Five](https://www.npmjs.com/package/johnny-five), and depending of the database you'll want to use, [PostgreSQL](https://www.npmjs.com/package/pg)
 or [MySQL](https://www.npmjs.com/package/mysql). As far as the databases are concerned, we'll see below how to install and setup them. 
 
-### 4. PostgreSQL
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sit amet tortor eu nisl suscipit dictum non at magna. Nam volutpat lacus quis justo ultricies maximus. Nullam non justo quis sapien mollis sodales vel a leo. Duis viverra cursus vestibulum. In tincidunt ullamcorper orci, vel maximus ex suscipit vitae. Vestibulum pretium diam non lectus pretium lobortis. Quisque mollis porta fringilla. Sed finibus laoreet tellus id efficitur. Curabitur id lectus purus. Nunc tincidunt dictum sagittis. Curabitur odio quam, suscipit in lacinia vitae, vestibulum et augue. Aenean et lacinia justo. 
-
-### 5. MySQL
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sit amet tortor eu nisl suscipit dictum non at magna. Nam volutpat lacus quis justo ultricies maximus. Nullam non justo quis sapien mollis sodales vel a leo. Duis viverra cursus vestibulum. In tincidunt ullamcorper orci, vel maximus ex suscipit vitae. Vestibulum pretium diam non lectus pretium lobortis. Quisque mollis porta fringilla. Sed finibus laoreet tellus id efficitur. Curabitur id lectus purus. Nunc tincidunt dictum sagittis. Curabitur odio quam, suscipit in lacinia vitae, vestibulum et augue. Aenean et lacinia justo. 
+Here are a couple of links to install [MySQL](https://websiteforstudents.com/getting-apache2-mysql-php-windows-10/), [PostgreSQL](https://www.guru99.com/download-install-postgresql.html) on Windows. However, it's better to use a Raspberry Pi as server; to that end, you should install your database on it **PUT LINKS TO INSTALL POSTGRESQL OR MYSQL ON RASPBERRY PI 3B+**
 
 ### How to set-up everything
 
 ### 1. Pluging your sensors
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sit amet tortor eu nisl suscipit dictum non at magna. Nam volutpat lacus quis justo ultricies maximus. Nullam non justo quis sapien mollis sodales vel a leo. Duis viverra cursus vestibulum. In tincidunt ullamcorper orci, vel maximus ex suscipit vitae. Vestibulum pretium diam non lectus pretium lobortis. Quisque mollis porta fringilla. Sed finibus laoreet tellus id efficitur. Curabitur id lectus purus. Nunc tincidunt dictum sagittis. Curabitur odio quam, suscipit in lacinia vitae, vestibulum et augue. Aenean et lacinia justo. 
+
 
 ### 2. Editing the code for your database
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sit amet tortor eu nisl suscipit dictum non at magna. Nam volutpat lacus quis justo ultricies maximus. Nullam non justo quis sapien mollis sodales vel a leo. Duis viverra cursus vestibulum. In tincidunt ullamcorper orci, vel maximus ex suscipit vitae. Vestibulum pretium diam non lectus pretium lobortis. Quisque mollis porta fringilla. Sed finibus laoreet tellus id efficitur. Curabitur id lectus purus. Nunc tincidunt dictum sagittis. Curabitur odio quam, suscipit in lacinia vitae, vestibulum et augue. Aenean et lacinia justo. 
+ 
 
 
