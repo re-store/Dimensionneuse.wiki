@@ -1,5 +1,3 @@
-# Overview
-
 In this section, the different parts of the Dimensionneuse will be presented.
 
 ## The server
