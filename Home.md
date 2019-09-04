@@ -1,5 +1,7 @@
 In this section, the different parts of the Dimensionneuse will be presented.
 
+![Project structure](https://github.com/WoMaParis/Dimensionneuse/raw/master/misc/structure.png)
+
 ## The server
 
 The entry point of the project (`main.js`) is meant to be run on a server.
